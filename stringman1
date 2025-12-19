@@ -1,0 +1,21 @@
+name = "Alice" #raw data
+age = 30 #raw data
+print(f"Hello, {name}! You are {age} years old.") 
+
+# another program
+item_price = 19.99
+item_cost = 5
+item_count = 3   # added missing variable
+
+total_cost = item_price * item_count
+print(f"Your total is ${total_cost:.2f} for {item_count} items.")
+
+# you can also use the self-documenting
+# expression specifier (=) for debugging
+bugs = 'roaches'
+count = 13
+print(f"Debugging {bugs=} {count=}")
+
+# This print out:A list:[1,2,3]  another code
+mylist=[1,2,3]
+print("A list: %s" %mylist)
